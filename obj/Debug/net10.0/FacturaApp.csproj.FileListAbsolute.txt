@@ -1,0 +1,14 @@
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\obj\Debug\net10.0\FacturaApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\obj\Debug\net10.0\FacturaApp.AssemblyInfoInputs.cache
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\obj\Debug\net10.0\FacturaApp.AssemblyInfo.cs
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\obj\Debug\net10.0\FacturaApp.csproj.CoreCompileInputs.cache
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\bin\Debug\net10.0\FacturaApp.exe
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\bin\Debug\net10.0\FacturaApp.deps.json
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\bin\Debug\net10.0\FacturaApp.runtimeconfig.json
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\bin\Debug\net10.0\FacturaApp.dll
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\bin\Debug\net10.0\FacturaApp.pdb
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\obj\Debug\net10.0\FacturaApp.dll
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\obj\Debug\net10.0\refint\FacturaApp.dll
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\obj\Debug\net10.0\FacturaApp.pdb
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\obj\Debug\net10.0\FacturaApp.genruntimeconfig.cache
+C:\Users\luisd\OneDrive\Desktop\FacturaApp\obj\Debug\net10.0\ref\FacturaApp.dll
